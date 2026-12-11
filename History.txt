@@ -1,0 +1,697 @@
+    1  git add count10.sh
+    2  git commit -m "Fix count10 output (closes #12)"
+    3  git push origin main
+    4  git status
+    5  clear
+    6  cd ~/devops
+    7  git@github.com:pearse1104/X00220689.git
+    8  git clone git@github.com:pearse1104/X00220689.git
+    9  cd ~/devops/X00220689
+   10  git status
+   11  echo "Hello" > hello.txt
+   12  cat hello.txt
+   13  git add hello.txt
+   14  git commit -m "Added hello.txt"
+   15  git branch -M main
+   16  git push -u origin main
+   17  clear
+   18  cat ~/.ssh/id_ed25519.pub
+   19  cd ~/devops/devsopsProj
+   20  git status
+   21  git branch
+   22  git status
+   23  cat count1.sh
+   24  cat count2.sh
+   25  cd ~/devops
+   26  mkdir -p v1
+   27  git clone git@github.com:maddoxmcd/devsopsProj.git v1/devsopsProj
+   28  cd ~/devops/v1/devsopsProj
+   29  git switch -c ONE-V1
+   30  git branch
+   31  cd ~/devops
+   32  mkdir -p v2
+   33  git clone git@github.com:maddoxmcd/devsopsProj.git v2/devsopsProj
+   34  cd ~/devops/v2/devsopsProj
+   35  git switch -c ONE-V2
+   36  git branch
+   37  clear
+   38  cd ~/devops/v1/devsopsProj
+   39  clear
+   40  git branch
+   41  nano count1.sh
+   42  bash count1.sh
+   43  git add count1.sh
+   44  git commit -m "Change count1 output to ONE(1)"
+   45  git push -u origin ONE-V1
+   46  clear
+   47  cd ~/devops/v2/devopsProj
+   48  cd ~/devops
+   49  ls
+   50  cd ~/devops/v2/devopsProj
+   51  cd ~/devops/v2
+   52  ls
+   53  cd ~/devops/v2/devopsProj
+   54  cd ~/devops/v2/devsopsProj
+   55  git branch
+   56  nano count1.sh
+   57  bash count1.sh
+   58  git add count1.sh
+   59  git commit -m "Change count1 output to 1(ONE)"
+   60  git push -u origin ONE-V2
+   61  clear
+   62  cd ~/devops
+   63  mkdir -p mergeTest
+   64  git clone git@github.com:maddoxmcd/devsopsProj.git mergeTest/devsopsProj
+   65  cd ~/devops/mergeTest/devsopsProj
+   66  git branch -a
+   67  git status
+   68  git merge origin/ONE-V1
+   69  git push origin main
+   70  git merge origin/ONE-V2
+   71  clear
+   72  cat count1.sh
+   73  nano count1.sh
+   74  bash count1.sh
+   75  clear
+   76  ~/devops/mergeTest/devsopsProj
+   77  git status
+   78  git add count1.sh
+   79  git commit -m "Resolve count1 conflict keeping ONE-V1"
+   80  git push origin main
+   81  git status
+   82  git log --oneline -5
+   83  cd ~/devops
+   84  clear
+   85  mkdir -p v1-2
+   86  git clone git@github.com:maddoxmcd/devsopsProj.git v1-2/devsopsProj
+   87  cd ~/devops/v1-2/devsopsProj
+   88  git switch -c TWO-V1
+   89  git branch
+   90  cd ~/devops
+   91  mkdir -p v2-2
+   92  git clone git@github.com:maddoxmcd/devopsProj.git v2-2/devsopsProj
+   93  git@github.com:maddoxmcd/devsopsProj.git
+   94  git clone git@github.com:maddoxmcd/devsopsProj.git ~/devops/v2-2/devsopsProj
+   95  cd ~/devops/v2-2/devsopsProj
+   96  git switch -c TWO-V2
+   97  git branch
+   98  cd ~/devops/v1-2/devsopsProj
+   99  git branch
+  100  nano count2.sh
+  101  bash count2.sh
+  102  git add count2.sh
+  103  git commit -m "Change count2 output to TWO(2)"
+  104  git push -u origin TWO-V1
+  105  clear
+  106  cd ~/devops/v2-2/devsopsProj
+  107  git branch
+  108  nano count2.sh
+  109  bash count2.sh
+  110  git add count2.sh
+  111  git commit -m "Change count2 output to 2(TWO)"
+  112  git push -u origin TWO-V2
+  113  clear
+  114  cd ~/devops/v1-2/devsopsProj
+  115  git branch
+  116  git push -u origin TWO-V1
+  117  git clone https://github.com/pearse1104/CA1-SOFTWARE
+  118  ls
+  119  cd CA1-SOFTWARE
+  120  ls
+  121  bash user-setup.sh
+  122  ls
+  123  git remote -v
+  124  git remote add second https://github.com/maddoxmcd/devopsCA1sw
+  125  gt remote -v
+  126  git remote -v
+  127  git add user-setup.sh
+  128  git add user.txt
+  129  git status
+  130  git commit -m "push to devopsCA1sw repo"
+  131  git push second
+  132  git status
+  133  git remote set-url second git@github.com:maddoxmcd/devopsCA1sw.git
+  134  git remote -v
+  135  git ls
+  136  ls
+  137  git add user-setup.sh
+  138  git add user.txt
+  139  git status
+  140  git commit -m "push"
+  141  clear
+  142  git status
+  143  ls
+  144  git add user-setup.sh
+  145  git status
+  146  git add
+  147  git add user.txt
+  148  git status
+  149  git push 
+  150  clear
+  151  cd ..
+  152  ls
+  153  git status
+  154  cd CA1-SOFTWARE
+  155  git status
+  156  git push -u origin-main
+  157  git remote -v
+  158  git push -u origin
+  159  clear
+  160  cd ..
+  161  git clone https://github.com/pearse1104/X00220689
+  162  clear
+  163  ls
+  164  cd CA1-SOFTWARE
+  165  ls
+  166  git status
+  167  git branch
+  168  git pull origin main
+  169  git status
+  170  git diff
+  171  git log
+  172  git push
+  173  ls
+  174  git add user.txt
+  175  ls
+  176  git status
+  177  git restore
+  178  git restore ~/CA1-SOFTWARE
+  179  git status
+  180  clear
+  181  curl -o mongodb-mongosh.deb https://downloads.mongodb.com/compass/mongodb-mongosh_1.10.6_amd64.deb
+  182  sudo dpkg -i mongodb-mongosh.deb
+  183  mongosh --version
+  184  curl icanhazip.com
+  185  mongosh "mongodb+srv://cluster0.iralmb6.mongodb.net/" --apiVersion 1 --username maddoxmcdonnell2005_db_user
+  186  curl icanhazip.com
+  187  mongosh --version
+  188  which mongosh
+  189  dpkg -l mongodb-mongosh
+  190  ls -lh mongodb-mongosh.deb
+  191  dpkg-deb -f mongodb-mongosh.deb Version
+  192  sudo dpkg -i --force-downgrade mongodb-mongosh.deb
+  193  mongosh --version
+  194  mongosh "mongodb+srv://cluster0.iralmb6.mongodb.net/" --apiVersion 1 --username maddoxmcdonnell2005_db_user
+  195  nslookup -type=SRV _mongodb._tcp.cluster0.iralmb6.mongodb.net
+  196  nc -vz ac-ier7hgr-s-hard-00-00.iralmb6.mongodb.net 27017
+  197  sudo apt-get update
+  198  sudo apt-get install netcat-openbsd -y
+  199  nc -vz ac-ier7hgr-s-hard-00-00.iralmb6.mongodb.net 27017
+  200  nslookup -type=SRV _mongodb._tcp.cluster0.iralmb6.mongodb.net
+  201  nc -vz ac-ier7hgr-shard-00-00.iralmb6.mongodb.net 27017
+  202  mongosh "mongodb+srv://cluster0.iralmb6.mongodb.net/" --apiVersion 1 --username maddoxmcdonnell2005_db_user
+  203  openssl s_client -connect ac-ier7hgr-shard-00-00.iralmb6.mongodb.net:27017 -servername ac-ier7hgr-shard-00-00.iralmb6.mongodb.net
+  204  mongosh "mongodb+srv://cluster0.8vfqrq6.mongodb.net/" --apiVersion 1 --username maddoxmcdonnell1_db_user
+  205  mongosh --version
+  206  curl icanhazip.com
+  207  mongosh "mongodb+srv://cluster0.8vfqrq6.mongodb.net/" --apiVersion 1 --username maddoxmcdonnell1_db_user
+  208  sed -i '1d' Lab4_MongoDB_3_data.txt
+  209  sed -i '1d' Lab4_MongoDB_3_data.tx
+  210  ls -la
+  211  ls *data*
+  212  sed -i '1d' Lab4_MongoDB_3_data.txt
+  213  sed -i '1d' Lab4_MongoDB_3_data.tx
+  214  sed -i '1d' Lab4_MongoDB_3_data.txt
+  215  mongosh "mongodb+srv://cluster0.8vfqrq6.mongodb.net/" --apiVersion 1 --username maddoxmcdonnell1_db_user
+  216  sed -i '1d' Lab4_MongoDB_3_data.txt
+  217  head -n 5 Lab4_MongoDB_3_data.txt
+  218  sed -i '1i db.customers.insertOne(' Lab4_MongoDB_3_data.txt
+  219  sed -i '2i { cust_id:"A1",' Lab4_MongoDB_3_data.txt
+  220  head -n 6 Lab4_MongoDB_3_data.txt
+  221  tail -n 10 Lab4_MongoDB_3_data.txt
+  222  grep -n '.' Lab4_MongoDB_3_data.txt | tail -n 15
+  223  awk 'NF {print NR ":" $0}' Lab4_MongoDB_3_data.txt | tail -n 15
+  224  mongosh "mongodb+srv://cluster0.8vfqrq6.mongodb.net/" --apiVersion 1 --username maddoxmcdonnell1_db_user
+  225  db.customers.countDocuments() 10
+  226  db.customers.countDocuments()
+  227  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  228  docker exec -it redis-tutorial redis-cli
+  229  docker stop redis-tutorial
+  230  docker rm redis-tutorial
+  231  clear
+  232  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  233  EXIT
+  234  clear
+  235  docker stop redis-tutorial
+  236  docker rm redis-tutorial
+  237  clear
+  238  docker run --name redis-lab9 -p 6379:6379 -d redis:latest
+  239  ssh -T git@github.com
+  240  cls
+  241  clear
+  242  git config --global user.name
+  243  git config --global user.email
+  244  clear
+  245  git config --global user.email
+  246  git config --global --list
+  247  clear
+  248  git clone git@github.com:maddoxmcd/devopsWeek1.git
+  249  clear
+  250  git clone git@github.com:maddoxmcd/devopsWeek1.git
+  251  cd ~/devopsWeek1
+  252  git status
+  253  git remote -v
+  254  clear
+  255  git switch -c ssh-test
+  256  echo "SSH push successful" > ssh-test.txt
+  257  git add ssh-test.txt
+  258  git commit -m "Test SSH push"
+  259  git push -u origin ssh-test
+  260  ls -la ~
+  261  gh repo list maddoxmcd --limit 100
+  262  clear
+  263  ls -la ~/devops
+  264  find ~/devops -maxdepth 3 -type d -name .git
+  265  clear
+  266  for d in   ~/devops   ~/devops/devsopsProj   ~/devops/v1/devsopsProj   ~/devops/v2/devsopsProj   ~/devops/mergeTest/devsopsProj   ~/devops/v1-2/devsopsProj   ~/devops/v2-2/devsopsProj; do   echo "========== $d ==========";   git -C "$d" status --short --branch 2>/dev/null;   git -C "$d" remote -v 2>/dev/null; done
+  267  clear
+  268  cls
+  269  clear
+  270  for d in "$HOME/devops" "$HOME/devops/devsopsProj" "$HOME/devops/v1/devsopsProj" "$HOME/devops/v2/devsopsProj" "$HOME/devops/mergeTest/devsopsProj" "$HOME/devops/v1-2/devsopsProj" "$HOME/devops/v2-2/devsopsProj"; do echo "========== $d =========="; git -C "$d" status --short --branch 2>/dev/null; git -C "$d" remote -v 2>/dev/null; done
+  271  for d in "$HOME/devops/devsopsProj" "$HOME/devops/mergeTest/devsopsProj" "$HOME/devops/v1-2/devsopsProj" "$HOME/devops/v2-2/devsopsProj"; do   echo "========== $d ==========";   git -C "$d" log --oneline --decorate -6;   echo "--- Files ---";   ls "$d"; done
+  272  clear
+  273  git -C "$HOME/devops/mergeTest/devsopsProj" show main:count2.sh
+  274  git -C "$HOME/devops/v1-2/devsopsProj" show TWO-V1:count2.sh
+  275  git -C "$HOME/devops/v2-2/devsopsProj" show TWO-V2:count2.sh
+  276  clear
+  277  cd ~
+  278  clear
+  279  ssh -T git@github.com
+  280  clear
+  281  git clone git@github.com:maddoxmcd/devsopsProj.git devops-Lab5
+  282  cd devops-Lab5
+  283  git remote set-url origin git@github.com:maddoxmcd/devops-Lab5.git
+  284  git remote -v
+  285  ls
+  286  git status
+  287  git branch
+  288  git push -u origin main
+  289  clear
+  290  git reset --hard 8ce1f27
+  291  clear
+  292  git push --force origin main
+  293  git reset --hard 8ce1f27
+  294  git push --force origin main
+  295  git log --oneline -5
+  296  git status
+  297  clear
+  298  cd ~
+  299  mkdir -p v1 v2
+  300  git clone git@github.com:maddoxmcd/devops-Lab5.git v1/devops-Lab5
+  301  git clone git@github.com:maddoxmcd/devops-Lab5.git v2/devops-Lab5
+  302  git -C ~/v1/devops-Lab5 switch -c ONE-V1
+  303  git -C ~/v2/devops-Lab5 switch -c ONE-V2
+  304  git -C ~/v1/devops-Lab5 branch
+  305  git -C ~/v2/devops-Lab5 branch
+  306  clear
+  307  nano ~/v1/devops-Lab5/count1.sh
+  308  cat ~/v1/devops-Lab5/count1.sh
+  309  clear
+  310  cd ~/v1/devops-Lab5
+  311  git add count1.sh
+  312  git commit -m "Change count1 output to ONE(1)"
+  313  git push -u origin ONE-V1
+  314  clear
+  315  nano ~/v2/devops-Lab5/count1.sh
+  316  cat ~/v2/devops-Lab5/count1.sh
+  317  clear
+  318  cd ~/v2/devops-Lab5
+  319  git add count1.sh
+  320  git commit -m "Change count1 output to 1(ONE)"
+  321  git push -u origin ONE-V2
+  322  clear
+  323  cd ~
+  324  mkdir mergeTest
+  325  git clone git@github.com:maddoxmcd/devops-Lab5.git mergeTest/devops-Lab5
+  326  cd ~/mergeTest/devops-Lab5
+  327  git branch
+  328  git status
+  329  clear
+  330  git merge ONE-V1
+  331  git fetch origin
+  332  git switch main
+  333  git merge origin/ONE-V1
+  334  cat count1.sh
+  335  git status
+  336  git merge origin/ONE-V2
+  337  clear
+  338  cat count1.sh
+  339  clear
+  340  nano count1.sh
+  341  cat count1.sh
+  342  git status
+  343  git add count1.sh
+  344  git status
+  345  clear
+  346  git commit -m "Resolve count1 conflict keeping ONE-V1"
+  347  git push origin main
+  348  git status
+  349  git log --oneline -5
+  350  clear
+  351  cd ~
+  352  mkdir -p v1-2 v2-2
+  353  git clone git@github.com:maddoxmcd/devops-Lab5.git v1-2/devops-Lab5
+  354  git clone git@github.com:maddoxmcd/devops-Lab5.git v2-2/devops-Lab5
+  355  git -C ~/v1-2/devops-Lab5 switch -c TWO-V1
+  356  git -C ~/v2-2/devops-Lab5 switch -c TWO-V2
+  357  git -C ~/v1-2/devops-Lab5 branch
+  358  git -C ~/v2-2/devops-Lab5 branch
+  359  clear
+  360  nano ~/v1-2/devops-Lab5/count2.sh
+  361  cat ~/v1-2/devops-Lab5/count2.sh
+  362  cd ~/v1-2/devops-Lab5
+  363  git add count2.sh
+  364  git commit -m "Change count2 output to TWO(2)"
+  365  git push -u origin TWO-V1
+  366  clear
+  367  nano ~/v2-2/devops-Lab5/count2.sh
+  368  cat ~/v2-2/devops-Lab5/count2.sh
+  369  cd ~/v2-2/devops-Lab5
+  370  git add count2.sh
+  371  git commit -m "Change count2 output to 2(TWO)"
+  372  git push -u origin TWO-V2
+  373  clear
+  374  gh auth status
+  375  gh auth login
+  376  841B-8891
+  377  gh auth status
+  378  clear
+  379  gh repo view maddoxmcd/lab6
+  380  clear
+  381  gh repo create lab6 --public
+  382  gh repo view maddoxmcd/lab6
+  383  clear
+  384  gh api -X PUT repos/maddoxmcd/lab6/collaborators/arcan-cmyk
+  385  clear
+  386  gh api --include repos/maddoxmcd/lab6/collaborators/arcan-cmyk
+  387  clear
+  388  gh api -X DELETE repos/maddoxmcd/lab6/collaborators/arcan-cmyk
+  389  gh api repos/maddoxmcd/lab6/collaborators/arcan-cmyk
+  390  clear
+  391  gh issue create --repo maddoxmcd/lab6 --title "create helloworld echo file" --body "echo hello Pearse from lab6" --assignee maddoxmcd --label enhancement
+  392  cd ~
+  393  clear
+  394  git clone git@github.com:maddoxmcd/lab6.git lab6-main
+  395  cd ~/lab6-main
+  396  git status
+  397  ls -la
+  398  clear
+  399  git switch -c Q12345
+  400  git branch
+  401  nano q1.sh
+  402  cat q1.sh
+  403  clear
+  404  nano q2.sh
+  405  cat q2.sh
+  406  nano q3.sh
+  407  cat q3.sh
+  408  nano q4.sh
+  409  cat q4.sh
+  410  nano q5.sh
+  411  cat q5.sh
+  412  ls q*.sh
+  413  for f in q1.sh q2.sh q3.sh q4.sh q5.sh; do   echo "===== $f =====";   cat "$f"; done
+  414  clear
+  415  git status
+  416  git add q1.sh q2.sh q3.sh q4.sh q5.sh
+  417  git commit -m "Add lab6 parts 1 to 5"
+  418  git push -u origin Q12345
+  419  git branch
+  420  git status
+  421  git log --oneline -3
+  422  clear
+  423  gh pr create --repo maddoxmcd/lab6 --base main --head Q12345 --title "Merge Q12345" --body "Pull request for merge Q12345 branch"
+  424  clear
+  425  gh pr merge Q12345 --repo maddoxmcd/lab6 --merge
+  426  gh pr view 2 --repo maddoxmcd/lab6
+  427  clear
+  428  git switch main
+  429  git pull origin main
+  430  nano q7.sh
+  431  nano q8.sh
+  432  ls q*.sh
+  433  cat q8.sh
+  434  cat q7.sh
+  435  clear
+  436  git status
+  437  git add q7.sh q8.sh
+  438  git commit -m "Add Lab 6 questions 7 and 8 scripts"
+  439  git push origin main
+  440  git status
+  441  git log --oneline -3
+  442  gh auth status
+  443  ssh -T git@github.com
+  444  git config --global --list
+  445  clear
+  446  gh repo create ca2-practical-practice --public --clone
+  447  pwd
+  448  gh repo clone maddoxmcd/ca2-practical-practice
+  449  ls -la
+  450  clear
+  451  cd ca2-practical-practice
+  452  git status
+  453  nano index.html
+  454  git status
+  455  cat index.html
+  456  git add index.html
+  457  git commit -m "Add initial HTML page"
+  458  git remote -v
+  459  git push -u origin master
+  460  git switch -c feature-login
+  461  git branch
+  462  git status
+  463  nano login.sh
+  464  chmod +x login.sh
+  465  ./login.sh
+  466  nano login.sh
+  467  ./login.sh
+  468  git add login.sh
+  469  git commit -m "add login bash script"
+  470  git push -u origin feature-login
+  471  gh pr create --base master --head feature-login
+  472  gh pr list
+  473  gh pr merge 1 --merge
+  474  git switch master
+  475  git pull origin master
+  476  git status
+  477  clear
+  478  git switch -c feature-homepage
+  479  nano homepage.txt
+  480  git add homepage.txt
+  481  git commit -m "Add homepage content"
+  482  git switch master
+  483  nano homepage.txt
+  484  git add homepage.txt
+  485  git commit -m "update homepage on master"
+  486  git switch feature-homepage
+  487  git merge master
+  488  git status
+  489  nano homepage.txt
+  490  cat homepage.txt
+  491  git add homepage.txt
+  492  git commit -m "Resolve homepage merge conflict"
+  493  git status
+  494  clear
+  495  gcloud config get-value project
+  496  gh auth status
+  497  ssh -T git@github.com
+  498  git config --global user.name
+  499  git config --global user.email
+  500  git config --global --list
+  501  gh auth status
+  502  clear
+  503* git clone git@git.com:pearse1104/DevOpsCA2q1
+  504  clear
+  505  git clone git@git.com:pearse1104/DevOpsCA2q1
+  506  clear
+  507  git clone git@git.com:pearse1104/DevOpsCA2q1.git
+  508  clear
+  509  git clone git@github.com:pearse1104/DevOpsCA2q1.git
+  510  ls -la
+  511  cd DevOpsCA2q1
+  512  ls -la
+  513  gh repo create DevOpsCA2q1 --public --clone
+  514  mkdir -p .github/workflows
+  515  cd -la
+  516  ls -la
+  517  ls
+  518  mv cicd.yml .github/workflows
+  519  ls
+  520  cd .github/workflows
+  521  ls
+  522  ls ~~
+  523  cd ~
+  524  cd DevOpsCA2q1
+  525  git add
+  526  git add .
+  527  ls
+  528  git add index.html
+  529  git add .github
+  530  git commit -m "commiting to repo"
+  531  git status
+  532  git push -u origin main
+  533  ls
+  534  ls -la
+  535  mv .github DevOpsCA2q1
+  536  mv index.html DevOpsCA2q1
+  537  cd DevOpsCA2q1
+  538  ls
+  539  ls -la
+  540  cd ~DevOpsCA2q1
+  541  cd ~
+  542  cd DevOpsCA2q1
+  543  ls
+  544  mv DevOpsCA2q1 ~
+  545  cd 
+  546  mkdir ca2Temp
+  547  cd DevOpsCA2q1
+  548  mv DevOpsCA2q1 ~ca2Temp
+  549  cd ~ca2Temp
+  550  cd
+  551  ls -la
+  552  cd ca2Temp
+  553  ls -la
+  554  ls 
+  555  cd
+  556  cd DevOpsCA2q1
+  557  ls
+  558  cd ca2Temp
+  559  cd ~ca2Temp
+  560  ls
+  561  mv index.html ~
+  562  ls
+  563  ls -la
+  564  mv .github
+  565  mv .github ~
+  566  cd ~
+  567  cd DevOpsCA2q1
+  568  ls
+  569  ls -la
+  570  cd
+  571  ls
+  572  mv index.html DevOpsCA2q1
+  573  cd -la
+  574  ls -la
+  575  mv .github DevOpsCA2q1
+  576  cd DevOpsCA2q1
+  577  ls
+  578  ls -ls
+  579  ls -la
+  580  git add index.html
+  581  git add .github
+  582  git commit -m "changes"
+  583  git push -u origin main
+  584  gh repo view maddoxmcd/DevOpsCA2q1
+  585  git clone git@github.com:maddoxmcd/DevOpsCA2q1.git
+  586  git status
+  587  cd
+  588  ls -la
+  589  cd DevOpsCA2q1
+  590  ls -la
+  591  cd 
+  592  git clone git@github.com:maddoxmcd/DevOpsCA2q1.git
+  593  cd ca2Temp
+  594  ls -la
+  595  ls
+  596  git clone git@github.com:maddoxmcd/DevOpsCA2q1.git
+  597  cd
+  598  cd DevOpsCA2q1
+  599  ls
+  600  mv index.html ~
+  601  mv .github ~
+  602  ls
+  603  cd
+  604  ls
+  605  mv index.html ca2Temp
+  606  mv .github ca2Temp
+  607  cd ca2Temp
+  608  ls
+  609  mv index.html DevOpsCA2q1
+  610  mv .github DevOpsCA2q1
+  611  ls -la
+  612  cd DevOpsCA2q1
+  613  git status
+  614  git add .github
+  615  git add index.html
+  616  git commit -m "commiting changes"
+  617  git push -u origin main
+  618  nano index.html
+  619  git add index.html
+  620  git commit -m "change to index html"
+  621  git push -u origin main
+  622  whoami > Me.txt
+  623  history > History.txt
+  624  ls -la
+  625  git add History.txt
+  626  git add Me.txt
+  627  git commit -m "commiting me and history txt"
+  628  git push -u origin main
+  629  clear
+  630  cd
+  631  clear
+  632  git clone git@github.com:pearse1104/DevOpsCA2q2
+  633  cd DevOpsCA2q2
+  634  ls -la
+  635  cd
+  636  cd CA2Temp
+  637  ls
+  638  cd ca2Temp
+  639  ls
+  640  cd DevOpsCA2q1
+  641  ls
+  642  cd .github/workflows
+  643  ls
+  644  nano cicd.yml
+  645  cd ~~
+  646  cd ~
+  647  cd ca2Temp
+  648  cd DevOpsCA2q1
+  649  git add .github
+  650  git commit -m "errors in yml fix"
+  651  git push -u origin main
+  652  cd 
+  653  cd ca2Temp
+  654  gh repo create DevOpsCA2q2 --public --clone
+  655  ls
+  656  mkdir .github/workflows
+  657  cd DevOpsCA2q2
+  658  mkdir .github
+  659  cd .github
+  660  mkdir workflows
+  661  cd
+  662  cd DevOpsCA2q2
+  663  ls
+  664  mv hello.sh ~/ca2Temp/DevOpsCA2q2
+  665  ls
+  666  mv index.html ~/ca2Temp/DevOpsCA2q2
+  667  mv bash-ci.yml ~/ca2Temp/DevOpsCA2q2/.github/workflows
+  668  cd
+  669  cd ca2Temp
+  670  cd DevOpsCA2q2
+  671  ls
+  672  ls -la
+  673  cd ~
+  674  cd ca2Temp
+  675  cd DevOpsCA2q2/.github/workflows
+  676  ls
+  677  nano bash-ci.yml
+  678  cd ~/ca2Temp/DevOpsCA2q1/.github/workflows
+  679  ls
+  680  nano cicd.yml
+  681  cd ~/ca2Temp/DevOpsCA2q2/.github/workflows
+  682  ls
+  683  nano bash-ci.yml
+  684  cd ~/ca2Temp/DevOpsCA2q2
+  685  ls
+  686  cd ~/ca2Temp/DevOpsCA2q2/.github/workflows
+  687  nano bash-ci.yml
+  688  cd ~/ca2Temp/DevOpsCA2q2
+  689  git add .github
+  690  git add hello.sh
+  691  git add index.html
+  692  git commit -m "commiting incase i run out of time"
+  693  git push -u origin main
+  694  git status
+  695  git push -u origin master
+  696  whoami > Me.txt
+  697  history > History.txt
